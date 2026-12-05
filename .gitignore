@@ -54,5 +54,7 @@ data/
 
 #chroma DB
 chroma_db/
+/chroma_db2/
+/.chroma_db2-build-*/
 
 
